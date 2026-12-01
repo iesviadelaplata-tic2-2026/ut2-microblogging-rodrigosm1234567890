@@ -3,91 +3,122 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mi bitácora</title>
-  <link rel="stylesheet" href="css/estilos.css">
+  <meta name="description" content="Página Web que simula ser un post de la protagonista Yuuna Yunohana, del anime Yuragi no Yuuna.">
+  <title>Bitácora de un espíritu</title>
+  <link rel="stylesheet" href="post.css">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://iesviadelaplata-tic2-2026.github.io/ut2-microblogging-tuusuario/">
+  <meta property="og:title" content="Bitácora de un espíritu">
+  <meta property="og:description" content="Post 'creados' por la protagonista del anime 'Yuragi no Yuuna', Yuuna Yunohana.">
+  <meta property="og:image" content="Portada.png">
+  <meta property="og:image:alt" content="Yuuna sonriendo a la cámara.">
+  <meta name="twitter:card" content="summary_large_image">
+
 </head>
 <body>
-
+ 
   <!-- CABECERA: cambia el lema, el título y la descripción -->
   <header class="cabecera">
-    <span class="lema">ANIME</span>
-    <h1>Yuragi no Yuuna-san</h1>
-    <p>Un anime que no olvidarás.</p>
+    <span class="lema">BITÁCORA DE</span>
+    <h1>Yuuna-san</h1>
+    <p>La bitácora de vuestro espíritu favoritooo.</p>
+    <br>
+    <aside class="compartir">
+    <p><h5>
+      Comparte esta bitácora:
+      <a href="https://bsky.app/intent/compose?text=Diario%20de%20una%20corredora%20https%3A%2F%2Fiesviadelaplata-tic2-2026.github.io%2Fut2-microblogging-tuusuario%2F" target="_blank">Bluesky</a> -
+      <a href="https://share.joinmastodon.org/#text=Diario%20de%20una%20corredora%20https%3A%2F%2Fiesviadelaplata-tic2-2026.github.io%2Fut2-microblogging-tuusuario%2F" target="_blank">Mastodon</a> -
+      <a href="https://wa.me/?text=Diario%20de%20una%20corredora%20https%3A%2F%2Fiesviadelaplata-tic2-2026.github.io%2Fut2-microblogging-tuusuario%2F" target="_blank">WhatsApp</a>
+    </h5></p>
+  </aside>
   </header>
-
+ 
   <!-- TIMELINE: cada post es un <article class="post">. El más reciente, arriba -->
   <main class="timeline">
-
+ 
     <article class="post">
       <header class="post-cabecera">
         <h2>¡Nuevos servicios disponibles en la posada!</h2>
         <p class="meta">
-          @Yuunaaa · <time datetime="2026-11-26">26 nov.</time>
+          @Yuunaaa · <time datetime="2026-11-26">1 jan.</time>
           <span class="tipo">Texto</span>
         </p>
       </header>
-      <p>¡Chitose-chan ha ampliado los servicios de la posada, añadiendo también masajes!<a class="etiqueta" href="#">#ChitoseEsLaMejor</a></p>
+      <p>¡Gracias a todos por ayudar con la tarea de construir esta nueva sala!<a class="etiqueta" href="#">#ChicosSoisLosMejoreees</a></p>
+      <p>3/3</p>
       <footer class="post-pie">
         <p>💬 0 · 🔁 0 · ❤️ 0</p>
       </footer>
     </article>
-    
+   <article class="post">
+      <header class="post-cabecera">
+        <h2>¡Nuevos servicios disponibles en la posada!</h2>
+        <p class="meta">
+          @Yuunaaa · <time datetime="2026-11-26">1 jan.</time>
+          <span class="tipo">Texto</span>
+        </p>
+      </header>
+      <p>¡Se ha añadido una nueva sala donde Koyuzu os dejará las articulaciones como nuevas!<a class="etiqueta" href="#">#KoyuzuEsLaMejor</a></p>
+      <p>2/3</p>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
     <article class="post">
       <header class="post-cabecera">
-        <h2>¡¡Disfrutando de un lindo día!!</h2>
+        <h2>¡Nuevos servicios disponibles en la posada!</h2>
         <p class="meta">
-          @Yuunaaa · <time datetime="2026-11-26">26 nov.</time>
+          @Yuunaaa · <time datetime="2026-11-26">1 jan.</time>
+          <span class="tipo">Texto</span>
+        </p>
+      </header>
+      <p>¡Chitose-chan ha ampliado los servicios de la posada! Os cuento los nuevos servicios a continuación:<a class="etiqueta" href="#">#ChitoseEsLaMejor</a></p>
+      <p>1/3 🧵</p>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
+ 
+   
+ 
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>¡¡Rica cocina para hoy!!</h2>
+        <p class="meta">
+          @Yuunaaa · <time datetime="2026-11-26">23 dic.</time>
         </p>
       </header>
       <figure class="post-imagen">
-        <img src="img/215552.png" alt="Tomando el sol."><!-- cambiar imagen por una hecha por IA -->
+        <img src="StockCake-Noche_de_Ramen_Humeante-3884753-standard.png" alt="Cocinando algo rico.">
         <span class="tipo">Foto</span>
         <figcaption><h6>CCND.</h6></figcaption>
       </figure>
-      <p>¡¡¡Estoy disfrutando de un día supersoleado en la mejor posada de Japón, junto a mis increibles amigos!!! <a class="etiqueta" href="#">#MiEtiqueta</a></p>
+      <p>Espero no envenenarles esta vez... <a class="etiqueta" href="#">#CocinarMola</a></p>
       <footer class="post-pie">
         <p>💬 0 · 🔁 0 · ❤️ 0</p>
       </footer>
     </article>
-    <!-- POST DE FOTO -->
+ 
     <article class="post">
       <header class="post-cabecera">
-        <h2>Nombre visible</h2>
+        <h2>¡¡Nonko-chan ha escrito un manga de mi vidaa!! (o mejor dicho, de mi experiencia siendo una fantasma)</h2>
         <p class="meta">
-          @tu_alias · <time datetime="2026-11-26">26 nov.</time>
-        </p>
-      </header>
-      <figure class="post-imagen">
-        <img src="img/ejemplo.svg" alt="Dibujo de unas montañas con el sol detrás">
-        <span class="tipo">Foto</span>
-        <figcaption>Imagen: «Ejemplo», de la plantilla de TIC II (sustitúyela por la tuya, con su autor y su licencia).</figcaption>
-      </figure>
-      <p>Aquí va el texto del post. Una idea por post y lo importante al principio. <a class="etiqueta" href="#">#MiEtiqueta</a></p>
-      <footer class="post-pie">
-        <p>💬 0 · 🔁 0 · ❤️ 0</p>
-      </footer>
-    </article>
-
-    <article class="post">
-      <header class="post-cabecera">
-        <h2>¡¡Nonko-chan ha escrito un manga de mi vidaa!! (o mejor dicho, de mi experiencia siendo una fantasma</h2>
-        <p class="meta">
-          @Yuunaaa · <time datetime="2026-11-26">26 nov.</time>
+          @Yuunaaa · <time datetime="2026-11-26">14 nov.</time>
           <span class="tipo">Texto</span>
         </p>
       </header>
-      <p>Aquí os dejo el enlace de donde podeis comprar su obra: <a href="https://www.elcorteingles.es/libros/A44355429-estuche-yuna-de-la-posada-yuragi/?utm_medium=cpc&utm_source=google&utm_campaign=eci_cyo_cyol_gads_sem_libros_20260301-20260831_pla_perf_64095&utm_content=na&utm_term=na&gclsrc=aw.ds&gad_source=1&gad_campaignid=19973635867&gbraid=0AAAAADeqBS1Iyr0SCL_RLO9yLxjYkC0jS&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlchcBeQTCSLwrLXNKAlgszWd_T7TPjovzwxoTBTDwqSZ-z36LgXZHYaAqZKEALw_wcB"  target="_blank">Obra de Nonko-chan.</a><a class="etiqueta" href="#">#LaHistoriaMiMásAllá</a></p>
+      <p>Aquí os dejo el enlace de donde podeis comprar su obra: <a href="https://www.elcorteingles.es/libros/A44355429-estuche-yuna-de-la-posada-yuragi/?utm_medium=cpc&utm_source=google&utm_campaign=eci_cyo_cyol_gads_sem_libros_20260301-20260831_pla_perf_64095&utm_content=na&utm_term=na&gclsrc=aw.ds&gad_source=1&gad_campaignid=19973635867&gbraid=0AAAAADeqBS1Iyr0SCL_RLO9yLxjYkC0jS&gclid=Cj0KCQiA8aTYBhCvARIsAJFINlchcBeQTCSLwrLXNKAlgszWd_T7TPjovzwxoTBTDwqSZ-z36LgXZHYaAqZKEALw_wcB%22  target="_blank">Obra de Nonko-chan.</a><a class="etiqueta" href="#">#LaHistoriaMiMásAllá</a></p>
       <footer class="post-pie">
         <p>💬 0 · 🔁 0 · ❤️ 0</p>
       </footer>
     </article>
-
-    <!-- POST DE CITA -->
+ 
     <article class="post">
       <header class="post-cabecera">
-        <h2>Nombre visible</h2>
+        <h2>Me siento nostálgica...</h2>
         <p class="meta">
-          @tu_alias · <time datetime="2026-11-26">26 nov.</time>
+          @Yuunaaa · <time datetime="2026-11-26">26 oct.</time>
           <span class="tipo">Cita</span>
         </p>
       </header>
@@ -95,20 +126,84 @@
         <p>«No quiero ir al más allá todavía... quiero disfrutar de una vida normal como cualquier chica de instituto».</p>
         <footer>— Yuuna Yunohana, <cite>Yuragi no Yuuna-san</cite></footer>
       </blockquote>
-      <p>Esta es la razón de por qué todavía no pudo macharme al más allá... ¡¡¡No puedo dejar a Kogarashi solo!!! <a class="etiqueta" href="#">#MásAllá</a></p>
+      <p>Esta es la razón de por qué todavía no puedo macharme al más allá... ¡¡¡No puedo dejar a Kogarashi solo!!! <a class="etiqueta" href="#">#MásAllá</a></p>
       <footer class="post-pie">
         <p>💬 0 · 🔁 0 · ❤️ 0</p>
       </footer>
     </article>
-
-    <!-- POST DE TEXTO -->
-    
-
+ 
+    <article class="post">
+        <header class="post-cabecera">
+            <h2>Cuando Kogarashi se metió a los baños termales... conmigo dentro 😅</h2>
+            <p class="meta">
+            @Yuunaaa · <time datetime="2026-11-26">29 sept.</time>
+            <span class="tipo">Diálogo</span>
+            </p>
+        </header>
+        <div class="dialogo">
+            <p><strong>Yo:</strong> ¡Kogarashi-san, no puedes entrar así como así a los baños termales de la posada!</p>
+            <p><strong>Kogarashi:</strong> ¡Perdón, Yuuna! ¡No sabía que estabas dentro!</p>
+            <p><strong>Yo:</strong> ¡Kyaaa! ¡Sal ahora mismo, por favor, qué vergüenza!</p>
+        </div>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
+ 
+   <article class="post">
+      <header class="post-cabecera">
+        <h2>¡¡Me han hecho una canción!!</h2>
+        <p class="meta">
+          @Yuunaaa · <time datetime="2026-11-26">13 sept.</time>
+          <span class="tipo">Audio</span>
+        </p>
+      </header>
+      <audio src="audio/Luna Haruna.mp3" controls></audio>
+        <p>Aquí podeis escuchar esta obra de arte hecha por la artista <strong>Luna Haruna</strong>. <a class="etiqueta" href="#">#CancionesATope</a></p>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
+ 
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>¡¡Hemos hecho un vídeo superchulo en la posadaa!!</h2>
+        <p class="meta">
+          @Yuunaaa · <time datetime="2026-11-26">26 aug.</time>
+        </p>
+      </header>
+      <figure class="post-video">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ZK-47qsGhKs?si=tvMdnBFjTvTI49Fg" title="Vídeo de la Intro de Yuragi no Yuuna" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <span class="tipo">Vídeo</span>
+      </figure>
+      <p>¡¡Teneis que veros este pedazo de vídeo que hemos montado todos juntos!! Seguro que os encantará. <a class="etiqueta" href="#">#VideosTodosJuntos</a></p>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
+ 
+    <article class="post">
+      <header class="post-cabecera">
+        <h2>¡¡Disfrutando de un lindo día!!</h2>
+        <p class="meta">
+          @Yuunaaa · <time>02 jul.</time>
+        </p>
+      </header>
+      <figure class="post-imagen">
+        <img src="Yuuna relajándose en el onsen de verano.png" alt="Tomando el sol.">
+        <span class="tipo">Foto</span>
+        <figcaption><h6>CCND.</h6></figcaption>
+      </figure>
+      <p>¡¡¡Estoy disfrutando de un día supersoleado en la mejor posada de Japón, junto a mis increibles amigos!!! <a class="etiqueta" href="#">#MásDíasDeSol</a></p>
+      <footer class="post-pie">
+        <p>💬 0 · 🔁 0 · ❤️ 0</p>
+      </footer>
+    </article>
   </main>
-
+ 
   <footer class="pie">
     <p>Bitácora creada por @Yuunaaa para TIC II · IES Vía de la Plata · Curso 2026-27</p>
   </footer>
-
+ 
 </body>
 </html>
