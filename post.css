@@ -248,3 +248,21 @@ a:active {
 .pie a:visited {
   color: #ffffff;
 }
+
+.compartir {
+  background-color: #ffffff;
+  border-bottom: 3px solid #e5e7eb;
+  color: #000000;
+  text-align: center;
+  padding: 16px 20px;
+}
+
+.compartir a {
+  font-weight: bold;
+  border: 1px solid  rgb(245, 214, 219);
+  padding: 4px 10px;
+}
+.compartir a:link,
+.compartir a:visited {
+  color: rgb(245, 214, 219);
+}
