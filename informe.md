@@ -27,7 +27,7 @@ Comparo tres plataformas de microblogging para decidir dónde publicaría los co
 
 Publicaría 'la Bitácora de un espíritu' en **X**. Mis posts son noticias povs de una protagonista muy querida por la comunidad, y por tanto, a muchos les gustará 'seguir' a una cuenta cuya dueño 'es' un espíritu de sus animes favoritos. Como además mis post son cortos, ya que solo hablan de cosas puntuales, como mensajes o experiencias, de forma muy breve, **X** me puede dar esa facilidad, además de que es una plataforma mucho más visitada dí a día.
 
-Como segunda opción usaría **Bluesky**, porque , a pesar de que no tiene tantos usuarios com X, es una plataforma mas o menos popular, y además, como tiene feeds personalizados, aquellas perosnas que les guste el anime lo encontrarán mucho mas fácil. **Tumblr** lo dejaría para un blog con textos más largos: sin un límite corto, se pierde lo que hace útil a una bitácora breve, y así sería difícil llegar a mi público. 
+Como segunda opción usaría **Bluesky**, porque , a pesar de que no tiene tantos usuarios com X, es una plataforma mas o menos popular, y además, como tiene feeds personalizados, aquellas perosnas que les guste el anime lo encontrarán mucho mas fácil. **Mastodon** lo dejaría para un blog con textos más largos: sin un límite corto, se pierde lo que hace útil a una bitácora breve, y así sería difícil llegar a mi público. 
 
 ## 4. Fuentes
 
