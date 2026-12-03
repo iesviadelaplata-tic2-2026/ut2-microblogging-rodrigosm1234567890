@@ -32,9 +32,9 @@ Como segunda opción usaría **Bluesky**, porque , a pesar de que no tiene tanto
 ## 4. Fuentes
 
 
-X (Centro de ayuda de X): Para verificar los límites de caracteres (280 estándar y 25 000 en Premium), la edad mínima global (13 años), el funcionamiento de los cronogramas («Para ti» y «Siguiendo») y la herramienta de inserción de publicaciones (Embed post).
-Bluesky (bsky.social y comunicado oficial de Bluesky Social PBC): Para confirmar su modelo de empresa de beneficio público (Public Benefit LLC), el protocolo AT, sus términos de servicio y los anuncios corporativos sobre su dirección ejecutiva (Jay Graber y Toni Schneider).
-Mastodon (joinmastodon.org): Para contrastar la gobernanza de Mastodon gGmbH (organización sin ánimo de lucro), los cambios en su dirección ejecutiva (Eugen Rochko y Felix Hlatky) y las normas del servidor principal mastodon.social.
-También me he apoyado bastante en el documento dado por el profesorado en la actividad.
+- X (Centro de ayuda de X: https://help.x.com/es): Para verificar los límites de caracteres (280 estándar y 25 000 en Premium), la edad mínima global (13 años), el funcionamiento de los feeds («Para ti» y «Siguiendo») y la herramienta de subir publicaciones.
+- Bluesky (bsky.social y comunicado oficial de Bluesky Social PBC: https://bsky.social/): Para ver su modelo de empresa de beneficio público (Public Benefit LLC), sus términos de servicio y los anuncios de la empresa sobre su CEO (Jay Graber y Toni Schneider).
+- Mastodon (joinmastodon.org: https://joinmastodon.org/): Para contrastar el CEO de Mastodon (organización sin ánimo de lucro), los cambios en su dirección ejecutiva (Eugen Rochko y Felix Hlatky) y las normas del servidor principal mastodon.social.
+- También me he apoyado bastante en el documento dado por el profesorado en la actividad.
 
-*He usado la IA para que me sugiriera páginas, y m ayudara a condensar la información.*
+*He usado la IA para que me sugiriera páginas, tales como la mencionada, y me ayudara a condensar la información.*
